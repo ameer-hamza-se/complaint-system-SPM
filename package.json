@@ -1,0 +1,14 @@
+{
+  "name": "campus-complaint-system",
+  "version": "1.0.0",
+  "description": "Campus Complaint and Maintenance Management System (CSE-494 Final Term)",
+  "main": "server.js",
+  "scripts": {
+    "build": "esbuild src/main.jsx --bundle --minify --outfile=public/bundle.js",
+    "start": "node server.js",
+    "seed": "node seed.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": { "react": "^19.0.0", "react-dom": "^19.0.0" },
+  "devDependencies": { "esbuild": "^0.25.0" }
+}
